@@ -70,14 +70,15 @@ define command{
 
 # Examples
 
- * Normal use
+## Normal use
 
 ```
 $ ./check_webpage.rb -u http://www.google.com
 OK - 15ko, 2 files, 0.74s
 ```
 
- * Verbose
+## Verbose
+
 ```
 $ ./check_webpage.rb -v -u http://www.google.com
 
@@ -97,7 +98,8 @@ Total size: 15ko
 OK - 15ko, 2 files, 3.33s
 ```
 
- * More verbose
+## More verbose
+
 ```
 $ ./check_webpage.rb -vv -u http://www.google.com
 
