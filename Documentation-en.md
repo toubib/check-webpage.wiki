@@ -1,4 +1,6 @@
-# Introduction
+# Documentation-en
+
+## Introduction
 
 The aim of this nagios plugin is to download a web page with all his content ( internals links only actually ). 
 
@@ -14,7 +16,7 @@ Main features:
  * Follow redirections 
  * Download all the links on the page or only the html 
 
-# Requirements
+## Requirements
  * Tested with Ruby
    * 1.8.7
    * 1.9.2
@@ -22,7 +24,7 @@ Main features:
  * [http://wiki.github.com/why/hpricot](hpricot)
  * [http://optiflag.rubyforge.org](optiflag)
 
-# Usage
+## Usage
 ```
 $ ./check_webpage.rb -h
 
@@ -68,16 +70,16 @@ define command{
 }
 ```
 
-# Examples
+## Examples
 
-## Normal use
+### Normal use
 
 ```
 $ ./check_webpage.rb -u http://www.google.com
 OK - 15ko, 2 files, 0.74s
 ```
 
-## Verbose
+### Verbose
 
 ```
 $ ./check_webpage.rb -v -u http://www.google.com
@@ -98,7 +100,7 @@ Total size: 15ko
 OK - 15ko, 2 files, 3.33s
 ```
 
-## More verbose
+### More verbose
 
 ```
 $ ./check_webpage.rb -vv -u http://www.google.com
