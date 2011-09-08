@@ -1,4 +1,4 @@
-# Documentation-en
+# Documentation [en]
 
 ## Introduction
 
@@ -50,9 +50,19 @@ Help for commands:
   -z          (Optional, takes 0 arguments)
                   --gzip, add gzip,deflate to http headers
   -n          (Optional, takes 0 arguments)
-                  --no-inner-links, do not dl inner links, get only the html (to use instead of check_http)
+                  --no-inner-links, do not dl inner links, get only the html
+  -a          (Optional, takes 1 argument)
+                  --auth user:password
+  -p          (Optional, takes 1 argument)
+                  --post param=data, use post request with data for the main page
   -u          (Required, takes 1 argument)
                   --url, absolute: [http://www.google.com]
+  -P          (Optional, takes 1 argument)
+                  --proxy, proxy address host[:port]
+  -Pu         (Optional, takes 1 argument)
+                  --proxy-user, proxy username
+  -Pp         (Optional, takes 1 argument)
+                  --proxy-pass, proxy password
 ```
 
  * `-c` Critical status time. If all or only one element is more than this time to download, a Critical status is returned.
