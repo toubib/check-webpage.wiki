@@ -20,6 +20,8 @@ Main features:
  * Tested with Ruby
    * 1.8.7
    * 1.9.2
+   * 2.1.8
+   * 2.2.4
 
  * [http://wiki.github.com/why/hpricot](hpricot)
  * [http://optiflag.rubyforge.org](optiflag)
